@@ -1,4 +1,4 @@
-## Hi there 👋
+## Welcome to (M3L) M3 Logics!
 
 <!--
 
@@ -10,3 +10,17 @@
 🍿 Fun facts - what does your team eat for breakfast?
 🧙 Remember, you can do mighty things with the power of [Markdown](https://docs.github.com/github/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
 -->
+
+> **Providing IT, and Software solutions with quality-first mindset!**
+
+> [!NOTE]
+> We are in very early stage and gathering every piece actively as our pre-preparation
+
+## Contact
+
+**Email**: `m3logics.bd@gmail.com`
+
+**Website**: `https://m3logics.com.bd`
+
+**Phone**: `+8801311-052448` (Whatsapp available)
+
